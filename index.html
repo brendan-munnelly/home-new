@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mary Smith | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "outline-variant": "#c7c4d8",
+              "primary": "#3525cd",
+              "secondary-fixed-dim": "#c3c0ff",
+              "on-primary-fixed": "#0f0069",
+              "on-surface-variant": "#464555",
+              "inverse-on-surface": "#f3f0ef",
+              "surface-container-low": "#f6f3f2",
+              "secondary": "#58579b",
+              "primary-container": "#4f46e5",
+              "tertiary-container": "#a44100",
+              "on-secondary-fixed": "#140f54",
+              "on-error": "#ffffff",
+              "surface": "#fcf9f8",
+              "error": "#ba1a1a",
+              "surface-variant": "#e5e2e1",
+              "inverse-primary": "#c3c0ff",
+              "on-background": "#1c1b1b",
+              "background": "#fcf9f8",
+              "surface-container-lowest": "#ffffff",
+              "on-surface": "#1c1b1b",
+              "primary-fixed-dim": "#c3c0ff",
+              "surface-container-highest": "#e5e2e1",
+              "on-tertiary-fixed-variant": "#7b2f00",
+              "on-secondary-fixed-variant": "#413f82",
+              "on-secondary-container": "#454386",
+              "on-secondary": "#ffffff",
+              "tertiary-fixed-dim": "#ffb695",
+              "on-primary-container": "#dad7ff",
+              "surface-container-high": "#ebe7e7",
+              "on-primary": "#ffffff",
+              "surface-tint": "#4d44e3",
+              "surface-container": "#f0edec",
+              "on-tertiary": "#ffffff",
+              "secondary-fixed": "#e2dfff",
+              "on-tertiary-fixed": "#351000",
+              "on-primary-fixed-variant": "#3323cc",
+              "surface-bright": "#fcf9f8",
+              "inverse-surface": "#313030",
+              "tertiary": "#7e3000",
+              "on-error-container": "#93000a",
+              "outline": "#777587",
+              "secondary-container": "#b6b4ff",
+              "primary-fixed": "#e2dfff",
+              "error-container": "#ffdad6",
+              "surface-dim": "#dcd9d9",
+              "on-tertiary-container": "#ffd2be",
+              "tertiary-fixed": "#ffdbcc"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .editorial-grid {
+        display: grid;
+        grid-template-columns: repeat(12, 1fr);
+        gap: 2rem;
+      }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 dark:bg-zinc-950/80 backdrop-blur-xl shadow-sm shadow-zinc-200/50 dark:shadow-none tonal-shift bg-zinc-50/50 dark:bg-zinc-900/50">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-8 py-4">
+<span class="text-xl font-bold tracking-tighter text-zinc-900 dark:text-zinc-100 font-headline">CURATOR.DEV</span>
+<div class="hidden md:flex items-center gap-8 font-manrope tracking-tight font-semibold">
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors" href="#">Portfolio</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors" href="#">About</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-indigo-600 text-white px-6 py-2 rounded-lg font-semibold hover:opacity-80 transition-all duration-300 scale-95 active:scale-90 font-manrope">Resume</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-24 overflow-hidden bg-surface">
+<div class="max-w-7xl mx-auto px-8 w-full editorial-grid">
+<div class="col-span-12 lg:col-span-8 flex flex-col justify-center">
+<span class="label-md font-label uppercase tracking-widest text-primary mb-6 font-semibold">Available for freelance</span>
+<h1 class="font-headline text-6xl md:text-8xl font-extrabold tracking-tighter text-on-surface mb-8 leading-[0.9]">
+                        Mary Smith.
+                    </h1>
+<p class="font-body text-xl md:text-2xl text-on-surface-variant max-w-2xl leading-relaxed mb-12">
+                        I'm an innovative front-end developer who loves to build human-friendly interfaces. Crafting digital experiences that balance aesthetic precision with functional clarity.
+                    </p>
+<div class="flex flex-wrap gap-6">
+<button class="bg-gradient-to-br from-primary to-primary-container text-white px-8 py-4 rounded-lg font-bold text-lg hover:scale-[1.02] transition-transform font-headline shadow-lg shadow-primary/20">
+                            View my work
+                        </button>
+<button class="bg-surface-container-high text-on-surface px-8 py-4 rounded-lg font-bold text-lg hover:bg-surface-container-highest transition-colors font-headline">
+                            Get in touch
+                        </button>
+</div>
+</div>
+<!-- Hero Abstract Decorative Element -->
+<div class="hidden lg:block lg:col-span-4 relative">
+<div class="absolute inset-0 bg-primary-container/5 rounded-3xl -rotate-3"></div>
+<div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl relative translate-x-4 translate-y-4">
+<img alt="Professional portrait of Mary Smith" class="w-full h-full object-cover" data-alt="Modern professional portrait of a female developer smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJwiDgeBkw73Cn4rOeRegmQLoL9muiU2c9KyaGpvm1rcbkYrPI7837vjnyKLrb4SwxM2SKBGvFqmC4_niinDM38JGOm9X0Vz0FPFnEDgHIy8Gm6o_1C1ihkmLuSH6R3Hh0NKBzfpuNfZM8d2OudwU4cbpm2fP2a5EuzRbngoZx61fE9xtF6H0zrunnKvBQm-cLN0C_LyzzkPY8rcpOSrAYVB_IbQsp5_mL8CuBU0t3lVo0EADz1z8yuYLWo0UsrUFvtVZzyL61Eoo_"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Breadth / Stats -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-wrap justify-between items-center gap-12 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-4xl" data-icon="terminal">terminal</span>
+<span class="font-headline font-bold text-xl">Typescript</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-4xl" data-icon="deployed_code">deployed_code</span>
+<span class="font-headline font-bold text-xl">React / Next.js</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-4xl" data-icon="palette">palette</span>
+<span class="font-headline font-bold text-xl">Tailwind CSS</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-4xl" data-icon="animation">animation</span>
+<span class="font-headline font-bold text-xl">Framer Motion</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Recent Projects Section -->
+<section class="py-32 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-8">
+<div class="max-w-xl">
+<span class="label-md font-label uppercase tracking-widest text-primary mb-4 font-bold">Selected Work</span>
+<h2 class="font-headline text-4xl md:text-5xl font-bold tracking-tight text-on-surface">
+                            Recent projects that define my craft.
+                        </h2>
+</div>
+<div class="flex gap-4">
+<button class="px-6 py-2 rounded-full bg-primary text-white font-semibold font-label text-xs uppercase tracking-widest">All</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest transition-colors font-semibold font-label text-xs uppercase tracking-widest">E-commerce</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant hover:bg-surface-container-highest transition-colors font-semibold font-label text-xs uppercase tracking-widest">Web3</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+<!-- Project Card 1 -->
+<div class="group flex flex-col gap-6">
+<div class="aspect-[16/10] bg-surface-container-low rounded-xl overflow-hidden relative">
+<img alt="Snazzy Fashion project" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Minimalist fashion e-commerce interface with clean typography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIzNQ8rIhZv8MdDL-ISw1Vno1ryKV0nm5lyYgJi3ABqgFwckw-ls1jgOZqm8IDlpbXMO7LuiVHwgd-33WM8LQxgjsrq8YbeP-3pROB_6VaG_SJS4A18vGNB1ecOKQfb4nqNBS0p1wWtT3J06X02qY9oaSLYpDCAA0BIQrSD5IpmjJCnef075Z5FvkFL-UZZ0UcR0oo42E_vCNBeXdU9LztjzR1SSh7A55ukmVcDQEB1pcM5-XQXxd7Bynv8dyBdZDOv7s3fqGb1t7j"/>
+<div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-headline text-2xl font-bold text-on-surface">Snazzy Fashion</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                                A premium e-commerce experience for high-end boutique brands with fluid transitions.
+                            </p>
+<a class="inline-flex items-center gap-2 text-primary font-bold mt-2 hover:translate-x-1 transition-transform" href="#">
+                                View project <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project Card 2 -->
+<div class="group flex flex-col gap-6 lg:mt-12">
+<div class="aspect-[16/10] bg-surface-container-low rounded-xl overflow-hidden relative">
+<img alt="Smooth Smoothies project" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Vibrant colorful smoothie delivery app interface design" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB37qDf1IjMp4_JPUuexkbA3sl7Dj8QU_7Tg2myzPaaF3E-mVmMNOGMnhSfaS7f30zjXJnu9LlZMHTkIY7gO46cQsByk0gpJPkdIh3we8MhBP2zN-3iT8RjW2MqRBOhcRxXP8ztn0lALecM1LaGiSUtD7XY6mq026G7zxBiTlucnG8sghDPK4LTgfE3ZPRL_jZZn5LxENI2mRt_INSTmUffEgpAoReKOBk9xLmOjtb5ahouePZrwxQ8Q7-EtvBt9ZCKn58lGhwK7tAj"/>
+<div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-headline text-2xl font-bold text-on-surface">Smooth Smoothies</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                                A vibrant, animation-heavy ordering system designed for a health-focused startup.
+                            </p>
+<a class="inline-flex items-center gap-2 text-primary font-bold mt-2 hover:translate-x-1 transition-transform" href="#">
+                                View project <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Project Card 3 -->
+<div class="group flex flex-col gap-6">
+<div class="aspect-[16/10] bg-surface-container-low rounded-xl overflow-hidden relative">
+<img alt="Crypto Wallet project" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Dark themed financial dashboard with glowing data charts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5_FwWEetvYPgi0DT3xmGhVM-SpVGpSZQFsCyRgGSZEPW60c-YHLooEnsHmAvzuVh05qxD_dniZo1JBDClF_9YPP-ERSp8FIHaQsHE4mO1LD3Vay_1Y-JQJqIdl8Tpzzkul0MXAicDWE2H4W1-95ptvCxxFvrX6P19unC-JigVeD96OcToGpe78GRbULpWLjyvtKVt-FtFsQb6vZPlf2Mxq70CR46bCWk19rAqHapo6M1TC-_3qAgAdmTsidAIMe722PYBz51SH5uI"/>
+<div class="absolute inset-0 bg-primary/10 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<div class="flex flex-col gap-2">
+<h3 class="font-headline text-2xl font-bold text-on-surface">Crypto Wallet</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                                A high-security, high-contrast dashboard for managing digital assets on the go.
+                            </p>
+<a class="inline-flex items-center gap-2 text-primary font-bold mt-2 hover:translate-x-1 transition-transform" href="#">
+                                View project <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Process / Philosophy Section -->
+<section class="py-32 bg-surface-container-low">
+<div class="max-w-7xl mx-auto px-8 editorial-grid">
+<div class="col-span-12 lg:col-span-5">
+<h2 class="font-headline text-4xl font-bold mb-8">Engineering with Design Integrity.</h2>
+<p class="font-body text-lg text-on-surface-variant leading-relaxed mb-8">
+                        I bridge the gap between imagination and implementation. My approach is rooted in structural logic and visual harmony, ensuring that every line of code serves the user's experience.
+                    </p>
+<div class="space-y-6">
+<div class="flex gap-4 items-start">
+<div class="mt-1 w-12 h-12 rounded-lg bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-xl mb-1">Aesthetic Polish</h4>
+<p class="text-on-surface-variant text-sm">Micro-interactions and typography that elevate the brand.</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="mt-1 w-12 h-12 rounded-lg bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" data-icon="bolt">bolt</span>
+</div>
+<div>
+<h4 class="font-headline font-bold text-xl mb-1">Performance First</h4>
+<p class="text-on-surface-variant text-sm">Optimized assets and lean code for lightning-fast delivery.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-6 lg:col-start-7">
+<div class="p-8 bg-inverse-surface rounded-2xl shadow-xl">
+<div class="flex items-center gap-2 mb-6">
+<div class="w-3 h-3 rounded-full bg-red-500"></div>
+<div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+<div class="w-3 h-3 rounded-full bg-green-500"></div>
+</div>
+<pre class="font-mono text-on-surface-variant text-sm leading-relaxed overflow-x-auto"><span class="text-indigo-400">const</span> <span class="text-white">Developer</span> = {
+  name: <span class="text-emerald-400">"Mary Smith"</span>,
+  passion: <span class="text-emerald-400">"Human-Centric UI"</span>,
+  toolkit: [<span class="text-emerald-400">"React"</span>, <span class="text-emerald-400">"Next.js"</span>, <span class="text-emerald-400">"Indigo Narrative"</span>],
+  render: () =&gt; {
+    <span class="text-indigo-400">return</span> <span class="text-white">Experience</span>.<span class="text-amber-400">elevate</span>({
+      speed: <span class="text-white">100</span>,
+      emotion: <span class="text-white">100</span>
+    });
+  }
+};</pre>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact CTA -->
+<section class="py-32 bg-surface">
+<div class="max-w-4xl mx-auto px-8 text-center">
+<h2 class="font-headline text-5xl md:text-7xl font-extrabold tracking-tighter mb-12">Let's create something remarkable.</h2>
+<div class="flex flex-col md:flex-row items-center justify-center gap-8">
+<a class="text-2xl md:text-3xl font-headline font-bold text-primary underline underline-offset-8 decoration-2 hover:decoration-4 transition-all" href="mailto:hello@marysmith.dev">hello@marysmith.dev</a>
+<div class="hidden md:block h-12 w-px bg-outline-variant"></div>
+<div class="flex gap-6">
+<span class="material-symbols-outlined text-3xl cursor-pointer hover:text-primary transition-colors" data-icon="link">link</span>
+<span class="material-symbols-outlined text-3xl cursor-pointer hover:text-primary transition-colors" data-icon="share">share</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 px-8 bg-zinc-50 dark:bg-zinc-900 tonal-layering-no-border flat no-shadows">
+<div class="flex flex-col md:flex-row justify-between items-center max-w-7xl mx-auto gap-6 font-inter text-sm tracking-wide">
+<div class="font-manrope font-bold text-zinc-900 dark:text-zinc-100">
+                CURATOR.DEV
+            </div>
+<div class="flex gap-8">
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-indigo-500 dark:hover:text-indigo-300 transition-colors underline-offset-4 hover:underline" href="#">Github</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-indigo-500 dark:hover:text-indigo-300 transition-colors underline-offset-4 hover:underline" href="#">LinkedIn</a>
+<a class="text-zinc-500 dark:text-zinc-400 hover:text-indigo-500 dark:hover:text-indigo-300 transition-colors underline-offset-4 hover:underline" href="#">Twitter</a>
+</div>
+<div class="text-zinc-500 dark:text-zinc-400">
+                © 2024 Digital Curator. Built with Precision.
+            </div>
+</div>
+</footer>
+</body></html>
